@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>間諜把門敞開著：長達兩年、針對至少 23 國的與中國相關間諜指令，仍可在 GitHub 上讀到</title>
+<meta name="description" content="Apiiro Research（2026-12-02）全文繁體中文非官方譯文。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="間諜把門敞開著：長達兩年、針對至少 23 國的與中國相關間諜指令，仍可在 GitHub 上讀到">
+<meta property="og:description" content="Apiiro Research（2026-12-02）全文繁體中文非官方譯文。">
+<meta property="og:image" content="https://lushinshang.github.io/shadowcloud-gitdoor-espionage/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="間諜把門敞開著：長達兩年、針對至少 23 國的與中國相關間諜指令，仍可在 GitHub 上讀到">
+<meta name="twitter:description" content="Apiiro Research（2026-12-02）全文繁體中文非官方譯文。">
+<meta name="twitter:image" content="https://lushinshang.github.io/shadowcloud-gitdoor-espionage/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/shadowcloud-gitdoor-espionage/translation-zh.html">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+<style data-theme>
+/* theme: security-spec */
+:root{--bg:#f5f7f9;--surface:#ffffff;--ink:#11161d;--muted:#4b5563;--line:#d4dce4;--accent:#007d6c;--accent-ink:#006154;--note:#ebf4f2;--code:#e6edf2;--link:#00578a;--card:#f0f6f5;--card-line:#a7d4cc;--shadow:0 1px 2px rgba(17,22,29,.05),0 12px 32px rgba(17,22,29,.075);--th-signal:#007d6c;--th-on-accent:#ffffff;--th-font-body:"PingFang TC","Hiragino Sans CNS","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--th-font-display:"PingFang TC","Hiragino Sans CNS","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--th-font-mono:"SF Mono",ui-monospace,"Cascadia Code","JetBrains Mono",Menlo,Monaco,Consolas,monospace;--th-radius:6px;--th-radius-card:6px;--th-radius-note:4px;--th-radius-code:3px;--th-h2-bar-w:2px;--th-h1-size:clamp(1.72rem,1.15rem + 2.35vw,2.95rem);--th-h1-weight:800;--th-h1-spacing:-0.02em;--th-h1-line:1.24;}
+@media (prefers-color-scheme: dark){:root{--bg:#101318;--surface:#171b23;--ink:#e7edf4;--muted:#98a4b5;--line:#27303d;--accent:#14e8cb;--accent-ink:#3bf7dd;--note:#132125;--code:#1f2733;--link:#6ec6ff;--card:#142225;--card-line:#245753;--shadow:0 2px 6px rgba(0,0,0,.38),0 18px 44px rgba(0,0,0,.5);--th-signal:#14e8cb;--th-on-accent:#101318;}}
+.skip{color:var(--th-on-accent)}
+body{font-family:var(--th-font-body)}
+h1,h2,h3{font-family:var(--th-font-display)}
+code,.mermaid-scroll pre{font-family:var(--th-font-mono)}
+h2{margin-left:0;padding-left:0;border-left:0;border-top:2px solid var(--th-signal,var(--accent));padding-top:10px}
+@media (min-width:761px){section.summary-card h2{border-top:0;padding-top:0}}
+header.hero{text-align:left;max-width:720px;margin-left:auto;margin-right:auto}
+header.hero h1,header.hero p.lede{margin-left:0}
+h1{word-break:keep-all;overflow-wrap:anywhere;font-size:var(--th-h1-size);font-weight:var(--th-h1-weight);letter-spacing:var(--th-h1-spacing);line-height:var(--th-h1-line);}
+figure img,.mermaid-scroll,.table-scroll,.lane{border-radius:var(--th-radius)}
+section.summary-card{border-radius:var(--th-radius-card)}
+aside.note{border-radius:var(--th-radius-note)}
+code{border-radius:var(--th-radius-code)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="TL;DR">TL;DR</a></li><li><a href="#sec-2" title="川普的俱樂部、工會、承包商與美軍">川普的俱樂部、工會、承包商與美軍</a></li><li><a href="#sec-3" title="台灣的政治、軍事與基礎設施">台灣的政治、軍事與基礎設施</a></li><li><a href="#sec-4" title="行動在曝光後仍持續運作">行動在曝光後仍持續運作</a></li><li><a href="#sec-5" title="西菲律賓海">西菲律賓海</a></li><li><a href="#sec-6" title="五大洲的受害者">五大洲的受害者</a></li><li><a href="#sec-7" title="他們自己的工具">他們自己的工具</a></li><li><a href="#sec-8" title="操作者">操作者</a></li><li><a href="#sec-9" title="GitHub repository 如何成為指令紀錄">GitHub repository 如何成為指令紀錄</a></li><li><a href="#sec-10" title="移除植入程式的方法">移除植入程式的方法</a></li><li><a href="#sec-11" title="如何偵測基於 GitHub 的 C2">如何偵測基於 GitHub 的 C2</a></li><li><a href="#sec-12" title="揭露">揭露</a></li><li><a href="#sec-13" title="先前研究">先前研究</a></li><li><a href="#sec-14" title="研究方法">研究方法</a></li><li><a href="#sec-15" title="附錄：入侵指標">附錄：入侵指標</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">全文譯文（非官方）</p>
+<h1>間諜把門敞開著：長達兩年、針對至少 23 國的與中國相關間諜指令，仍可在 GitHub 上讀到</h1>
+<p class="lede">Apiiro Research 全文繁體中文譯文（非官方）</p>
+<p class="byline">原文：Apiiro Research，2026-12-02　譯文整理：2026-12-04</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>非官方翻譯，由 AI 模型翻譯與審校（agy Gemini 4 Hydrogen 翻譯，Claude Sonnet 審校），未經人工逐句校稿。原文：<a href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener noreferrer">Apiiro Research，2026-12-02</a>，版權屬原作者，僅供閱讀與研究；如有出入以原文為準。權利人要求即下架。原圖未重製。工具資料夾名稱等引號內文字是由英文原文回譯，未必是原始中文字樣。回到<a href="index.html">導讀</a>。</p></aside>
+<p>Apiiro Research</p>
+<p>2026 年 12 月 2 日｜閱讀時間 27 分鐘</p>
+<p>GitHub 上有 80,409 條間諜指令</p>
+<p>向受害者索取了 2,902 個不重複的檔案</p>
+<p>23 個國家</p>
+<p>在 GitHub 上發現 92 個 C2（指揮控制）repository</p>
+<h2 id="sec-1">TL;DR</h2>
+<p>一個使用中文的間諜行動透過公開的 GitHub repository 管理其植入程式，因此其活動紀錄被保存了下來。我們解碼了 80,409 條指令，受害者遍及 23 個國家。</p>
+<p>在美國，他們鎖定了為大約 20 家川普旗下企業建置網站的公司，其中包括海湖莊園（Mar-a-Lago）及他的多間俱樂部。他們也鎖定了一家大型聯邦承包商的會計資料庫，以及美國最大產業工會之一的信箱，其中包括以其最高負責人命名的封存檔。</p>
+<p>在台灣主要在野黨（國民黨）黨主席與中國國家主席習近平會面的五天前，他們下令索取了她在該場會面中的談話要點。</p>
+<p>Kaspersky 在 11 月 17 日揭露了這項行動，而他們依然繼續運作。他們在 23 分鐘內就向國民黨的網路發送了一條新指令，接著寫入一個群組原則（Group Policy）工作，在該黨的機器上執行他們的程式。11 月 23 日，在台灣即將投票之際，他們又再度潛入。</p>
+<p>他們鎖定菲律賓海岸防衛隊關於西菲律賓海的文件，其中包括部分涉及駐該國美軍的文件。在標有日期的文件中，有一半在文件日期後的兩天內就被下令索取外傳，是對方密切監控的跡象。</p>
+<p>他們的工具組包含一個過去未曾有在野利用通報的 Windows kernel 漏洞利用程式，以及一個用來解密私人 Signal 訊息的工具。在他們上傳的 494 個程式中，有 70% 從未出現在 VirusTotal 上。</p>
+<p>紀錄顯示攻擊者位於中國大陸：他們遵循北京的辦公時間與中國大陸的國定假日行事曆，甚至連中國官方宣布為補班日的星期六也不例外，這種作息表在中國大陸以外沒有人會遵守。</p>
+<p>原本替他們藏身的管道，同樣能用來清除他們：GitHub 或持有法院命令的執法機關，可以向這些植入程式發送它們自己的退出指令，就像 FBI 在 2025 年對 PlugX 所做的一樣。</p>
+<p class="figcap">原圖：操作者向受害主機下令索取的不重複檔案，依類別分類（見<a href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener noreferrer">原文頁面</a>）</p>
+<p>在發表這份報告前，我們自 2026 年 11 月 19 日起已將相關 repository 通報給 GitHub、將驅動程式通報給 Microsoft，並通知了 CISA、FBI 以及大多數受影響國家的國家級電腦緊急應變小組（CERT）。</p>
+<p>長達兩年的時間裡，一個使用中文的間諜行動透過公開的 GitHub repository 操作其植入程式，而透過這些 repository 發送的每一條指令都留在了 commit 歷史紀錄中。間諜行動通常是透過其惡意軟體與伺服器被看見，很少是透過它們下達的命令。這份紀錄正是操作者自己的工作清單：他們向誰索取了什麼、在何時索取，橫跨每一個受害者，精確到分鐘。</p>
+<p>這項被 Kaspersky 在 11 月 17 日揭露並命名為 Operation ShadowCloud 的行動，是圍繞著一個名為 GitDoor 的後門建立的。為了發送指令，操作者會 commit 一個小型加密檔案。植入程式讀取並執行該檔案後，檔案隨後會被刪除。但 Git 會保留已刪除的檔案。我們從兩年的行動中找到了 80,409 條指令，並將每一條都解碼完成。Kaspersky 點名了九個操作者帳號，但並未公開其中的指令。我們識別出 104 個操作者 repository，其中 97 個過去從未被通報過；這 104 個當中有 92 個與受害主機有所連線。</p>
+<p class="figcap">原圖：2024 年 11 月至 2026 年 11 月每月解碼的 GitDoor 指令數量（見<a href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener noreferrer">原文頁面</a>）</p>
+<h2 id="sec-2">川普的俱樂部、工會、承包商與美軍</h2>
+<p>2017 年 4 月，唐納・川普在海湖莊園歡迎習近平。2026 年 11 月，操作者在建置該俱樂部網站的公司下令將俱樂部的網站資料夾壓縮打包。照片來源：白宮，公有領域。</p>
+<p>美國期中選舉結束兩天後，操作者列舉了一家為私人俱樂部建置網站的公司的客戶網站清單，並挑選出川普旗下的物業。</p>
+<p>他們下令將 32 個以 Trump 命名的網站資料夾壓縮成一個封存檔並傳送出去。這些資料夾（包括一座溜冰場以及部分網站的測試副本）涵蓋約 20 間川普俱樂部與度假村，其中包括海湖莊園、Bedminster 與 Doral。每個資料夾都存有網站的程式碼與設定檔。他們也下令索取川普集團（Trump Organization）資料夾，並聯繫了一台名為 TRUMP-WS1 的內部主機。</p>
+<p>根據解碼紀錄，事情是這樣開始的：他們列舉了客戶網站清單、打開其中一個川普俱樂部的資料夾，並在 18 分鐘後下令索取第一個壓縮後的川普網站。</p>
+<ul><li><code>06:34 UTC scanDir D:\ClientSites</code></li><li><code>06:35 UTC scanDir D:\ClientSites\TrumpNationalGolfClub2016ColtsNeck</code></li><li><code>06:53 UTC downloadFile C:\Users\Public\Documents\Trump-LaskerRink.zip</code></li></ul>
+<p>隔天，他們下令索取該廠商自家平台程式碼的封存檔：約 150 個模組，包含其單一登入、付款與會員名錄。這些指令全數發往該廠商的伺服器；紀錄中沒有任何內容顯示他們曾存取川普集團自家的網路。</p>
+<h3>工會總部</h3>
+<p>2025 年夏天，他們潛入了美國最大產業工會之一的總部 IT 系統。在一名 IT 管理員的電腦上，他們直接找鑰匙：</p>
+<ul><li>該管理員的出差用 VPN 設定檔</li><li>該工會的電子郵件帳號復原指南，以及會員入口網站的密碼重設畫面</li><li>員工名錄，以及一份涵蓋 2017 年至 2024 年的地方分會 Slack 匯出紀錄</li></ul>
+<p>他們鎖定了該工會的員工電子郵件封存檔，其中包括兩個以其最高負責人命名的封存檔，其中一個更被他們分三次下令傳送出去。為了維持存取權限，他們試圖竊取密碼、密碼雜湊值與瀏覽器工作階段 Cookie，藉此冒充員工身分。</p>
+<h3>聯邦承包商</h3>
+<p>2026 年 10 月，他們鎖定了一家聯邦承包商的會計資料庫以及該軟體廠商本身。他們試圖外傳整套軟體安裝檔（包括其 FedRAMP 客製化項目）以及一個 903 MB 的軟體建置版本，很可能是為了找出可用來攻擊其他美國政府承包商的漏洞。</p>
+<h3>駐菲美軍</h3>
+<p>透過菲律賓海岸防衛隊，操作者持續追蹤駐紮在該國的美軍動態。他們在年度肩並肩（Balikatan）演習備忘錄撰寫兩天後便下令索取該份備忘錄、索取有關美國海軍陸戰隊輪調的文件，並在一份美菲聯合海上行動的行動後報告所標日期一週後下令索取該報告。</p>
+<h2 id="sec-3">台灣的政治、軍事與基礎設施</h2>
+<p>國民黨主席鄭麗文於 2026 年 4 月 7 日抵達上海。兩天前，操作者已下令索取她對習近平的談話要點。影片截圖：中國新聞社，經由 Wikimedia Commons，CC BY 4.0。</p>
+<h3>與習近平會面前，在野黨的講稿</h3>
+<p>在台灣主要在野黨領袖與習近平會面之前，操作者便已下令索取她的講稿。國民黨是主張與北京建立更緊密關係的政黨，其主席鄭麗文於 2026 年 4 月 10 日在北京與習近平會面。4 月 5 日，操作者從該黨的大陸事務部下令索取她針對「重要會談」的最終版談話要點，以及她對北京市委書記的談話要點。以下為解碼後的指令：</p>
+<ul><li><code>downloadFile F:\大陸部\115兩黨高層會面\行程文稿\重要會談講話參考-最終版(7-2).docx</code></li></ul>
+<p>該路徑的意思是：大陸事務部、「2026 年兩黨高層會面」、行程文稿、「重要會談講話參考，最終版（7-2）」。</p>
+<p class="figcap">原圖：上：操作者在國民黨主席 2026 年 4 月北京行前後下令索取的國民黨文件。下：國民黨中常會召開隔天，對一台國民黨機器發出的七分鐘指令（見<a href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener noreferrer">原文頁面</a>）</p>
+<p>他們一路追蹤該趟行程，直到成果出爐。隔天，他們下令索取下一份修訂版以及籌備會議紀錄。當北京在行程結束時宣布十項對台措施，他們在三天後下令索取該黨對這些措施的摘要，並在 5 月 8 日下令索取習近平談話的全文及該黨針對這些措施的工作計畫。</p>
+<h3>選舉年的三大政黨</h3>
+<p>在 11 月 28 日地方選舉前，操作者從內部閱覽台灣的政黨政治，遍及各政治光譜。台灣有三個主要政黨：執政的民主進步黨（DPP）、國民黨（KMT），以及規模較小、投票時常與國民黨立場一致的台灣民眾黨（TPP）。</p>
+<p>在國民黨方面，他們在 2025 年 11 月國民黨與民眾黨主席高峰會舉行的當天，下令索取該高峰會的資料，並在該黨中常會召開隔天下令索取會議紀錄草稿。從一名民眾黨立法委員的辦公室，他們下令索取該黨團在議場攻防的策略、給選舉委員會被提名人的問卷，以及兵役法規的修正草案。從民進黨新竹辦公室，他們下令索取該黨中央各部門主管名錄以及地方選舉的提名時程表。</p>
+<h3>軍方供應商</h3>
+<p>操作者透過供應商鎖定台灣軍方，這些規模較小的公司所擁有的檔案能勾勒出部隊、訂單與基地的分布。兩家向軍方供應無人機的公司，其業務資料夾遭到列舉且檔案被下令索取。其中一家保存了海軍陸戰隊、海軍與陸軍單位的付款與報價資料夾。從另一家公司，他們下令索取一份陸軍訓練無人機訂單的相關檔案，並相隔七個月、從兩個不同的 repository 兩度下令索取該公司致國防部關於更換遙控器的信函。從一家負責軍事基地自動化的承包商，他們下令索取監控系統架構圖、營區 CAD 圖面與 IP 表。</p>
+<h3>透過承包商鎖定基礎設施</h3>
+<p>針對台灣的基礎設施，操作者鎖定的是理解乃至可能干擾這些系統所需的技術檔案，對象主要是建置與維護這些系統的承包商。他們列舉了一套捷運維護系統的原始碼目錄樹，並下令索取一家自來水公司的智慧水表文件、來自高雄的工業控制設定檔，以及來自一家攝影機製造商韌體資料夾的私鑰。</p>
+<h2 id="sec-4">行動在曝光後仍持續運作</h2>
+<p>Kaspersky 的報告於 11 月 17 日 08:00 UTC 上線。操作者自己的指令顯示了他們接下來的行動。</p>
+<p class="figcap">原圖：Kaspersky 報告發布前後每小時的操作者指令數，2026 年 11 月 17 日至 19 日（UTC）（見<a href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener noreferrer">原文頁面</a>）</p>
+<p>11 月 17 日 07:45 UTC。在報告發布前 15 分鐘，他們將一個 Windows kernel 漏洞利用程式上傳到服務國民黨的 repository。這是 CVE-2026-42980 公開漏洞利用程式的重建版本，Microsoft 已於 6 月修補該漏洞，目前仍將其列為尚未遭到利用。該漏洞也不在 CISA 的已知被利用漏洞清單中。</p>
+<p>11 月 17 日 08:23 UTC。在報告發布後 23 分鐘，一條新指令傳送到一台存放國民黨網域原則檔案的主機。報告發布後，他們當天排入了 239 條指令，其中 188 條傳送到該主機。他們編寫了一個群組原則（Group Policy）工作，設定在該黨的 16 台主機上執行他們的程式，並植入了兩個載入器，以及一個透過 Microsoft 驅動程式認證簽署的偽裝驅動程式。</p>
+<p>11 月 18 日 07:31 UTC。第二個群組原則（Group Policy），這次沒有主機篩選條件。截至 09:45 UTC，他們已在 12 個 C2（指揮控制）repository 中額外排入了 454 條指令。當天下午，他們在自己的一台測試主機上，試用了一個用於 rootkit 驅動程式的控制程式，該驅動程式可隱藏處理程序、網路連線、連接埠與檔案。</p>
+<p>11 月 19 日 06:02 至 06:38 UTC。回到國民黨的主機上，他們上傳了一個經過修改的 SockTail 建置版本，這是一款開源工具，可將主機加入私有的 Tailscale 網路並開啟進入該網路的代理。一旦執行，就能為他們提供一條不依賴 GitHub、進入該黨網路的途徑。指令中並未顯示該程式是否已啟動。</p>
+<p>11 月 20 日。他們在一個新的菲律賓政府受害者——國家營養委員會（National Nutrition Council）——的網路中擴散，並在一個我們尚未識別的受害者處上傳了新工具。</p>
+<p>11 月 23 日。經過一個平靜的週末後，第一條指令於北京時間 08:32 發出。當天下午，也就是台灣地方選舉前 5 天，他們在國民黨開啟了一個新的工作階段，目標是一台存放該黨網站與金流網站資料夾的主機。他們下令透過 Pusher 訊息服務（另一個 GitHub 之外的管道）建立代理，並投放了工具。同一天，拉丁美洲與義大利團隊在一台我們尚未識別的伺服器上，植入了一個偽裝成 Windows DFS 元件的 DLL 側載套件。</p>
+<p>截至我們於 11 月 23 日進行最後一次檢查時，他們當天已向受害主機發送了 236 條指令。</p>
+<h2 id="sec-5">西菲律賓海</h2>
+<p>操作者幾乎在菲律賓海岸防衛隊的文件撰寫完成當下就加以閱讀。在他們下令索取的附日期海岸防衛隊文件中，索取時距文件日期的中位數為 2 天，而所有受害者的中位數則為 32 天。他們在馬尼拉一場大型集會的紅色警戒無線電訊息發布隔天（即集會開始前一天），便下令索取該訊息。海岸防衛隊收到的指令數量比任何其他受害者都多：一年內共計 3,696 條，索取了 248 個不重複的檔案名稱。</p>
+<h3>情報、部隊與 Signal 訊息</h3>
+<p>他們打開了一個標記為機密的共用磁碟資料夾，並下令索取菲律賓海岸防衛隊的能力與戰備簡報。他們索取了情報報告、部隊調動報告以及部隊名冊。2026 年 9 月，在菲律賓武裝部隊的一台作戰電腦上，他們在下一次演習的最終規劃簡報標註日期的隔天，下令索取該演習的規劃簡報，以及一份四方安全對話（Quad）海事態勢感知投影片。</p>
+<p>10 月 15 日，他們上傳了一個用於解密桌面版 Signal 資料庫的小型工具，並下令從一名軍方使用者的設定檔中將訊息匯出為純文字檔。該工具最後一次被下令執行是在 11 月 17 日上午，於另一台主機上進行，時間約在 Kaspersky 報告發布前 5 小時。</p>
+<h3>艦艇、演習與盟友</h3>
+<p>在 2025 年底不到一個月的時間內，他們向作戰參謀單位下令索取了 121 份文件，其中包括西菲律賓海的艦艇部署，以及關於黃岩島中國船隻的投影片。這些索取要求在 2026 年持續進行：包括一份申請派遣飛機接送官員前往南沙群島的申請書，以及一場多邊海上演習開始前兩週的已簽署規劃文件。他們還在日本海上保安廳訓練艦停靠馬尼拉港前 10 天，下令索取關於該次靠港訪問的信函。</p>
+<h2 id="sec-6">五大洲的受害者</h2>
+<p>在羅馬，同樣曾對某加勒比海國家外交部下手的那組團隊，於 2026 年春季在義大利頂尖外交政策智庫之一的檔案伺服器上停留了五週。在下達第一條指令的兩分鐘後，他們打開了該機構的郵件共用資料夾，接著下令索取 14 個信箱（其中包括他們兩度下令索取的院長郵件封存檔）、IT 管理員的網路紀錄，以及至少 300 MB 的分割封存檔。他們的其中一個匯出工具預設為選取最後修改時間為 2026 年的信箱檔案。在離開之前，他們使用同一組團隊曾在阿根廷外交部使用的工具，下令清除該伺服器的事件紀錄。7 月時他們再次回來，並下令索取該機構的網域控制站資料庫，其中存有每個帳號的密碼雜湊值。</p>
+<p>在史瓦帝尼，他們於賴清德總統進行國是訪問的三週後抵達。僅憑一組共用的管理員密碼，他們就得以橫行該國的國家資料中心。他們下令索取電子簽證與付款設定檔、2024 年的邊境出入境紀錄，以及一個政府網站憑證的私鑰。兩個月後，他們又回來索取更新後的憑證。</p>
+<p>在秘魯，他們使用了同一個國防部服務台帳號長達五個月，期間密碼始終未變。透過該帳號，他們接觸到一台檔案伺服器，並下令變更其遠端桌面設定。隨後，他們在 2024 年 12 月至 2025 年 4 月期間的七個不同日子裡再次回來，從其檔案共用資料夾中下令索取 81 個 RAR 分割檔，最先下手的是名為 pst 的資料夾。</p>
+<p>在該加勒比海國家外交部，他們於 2026 年 1 月回來索取年終盤點資料；8 月時，他們攻擊了該部的憑證授權單位（CA）與網域控制站，下令索取網域目錄的傾印資料，並向其負責美國事務司的 41 台電腦發送 ping 探測。在某中亞國家外交部，他們投放了一個 Veeam 帳密憑證解密工具，並下令索取備份封存檔。</p>
+<p>在其他地方，他們下令索取印度國家電子收費系統中某收費站伺服器的設定檔、墨西哥經濟部存放密碼的登錄檔（hive）、某加勒比海國家能源部關於原油煉製的大使館電報，以及一家寮國銀行三年間的對外 SWIFT 紀錄。他們也接觸到了菲律賓司法部網路犯罪辦公室。其餘受害者位於巴西（該批主機位於巴西駐貝魯特使館的網域上）、烏干達、尚比亞、柬埔寨、泰國，以及地圖上顯示的其他國家。</p>
+<h2 id="sec-7">他們自己的工具</h2>
+<p>操作者上傳了 494 個 Windows 程式，其中有 347 個是 VirusTotal 從未見過的。在我們分析的 355 個程式中，只有兩個符合 Kaspersky 或 Sophos 公布的雜湊值。大多數都是客製化的：170 個側載 DLL 中有 117 個來自同一個程式碼庫，每個都放置在會載入它的已簽章合法程式旁邊。從投放在它們旁邊的 payload 檔案中，我們解碼出 87 個不同版本的 GitDoor 植入程式，沒有一個是 Kaspersky 公布的版本。</p>
+<p class="figcap">原圖：操作者上傳的 494 個 Windows 程式中，有 347 個在 2026 年 11 月 18 日時於 VirusTotal 上沒有紀錄（見<a href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener noreferrer">原文頁面</a>）</p>
+<p>他們的客製化開發集中在他們最想要的目標上：郵件與訊息。在 2025 年 11 月的兩天內，他們建置了 28 個版本的工具，用來竊取 Exchange 郵件伺服器的金鑰，其中早期版本是在使用前幾分鐘才編譯的。他們在菲律賓海岸防衛隊的檔案共用區投放了五次 Signal Desktop 解密工具，以及一個從 11 款通訊軟體竊取資料的外掛程式，其中包括 WeChat、LINE、Telegram 與 WhatsApp。針對 WhatsApp Desktop，他們建置了自己的工具鏈，持續發送了九個月，該工具鏈能復原本機訊息資料庫的金鑰，並在受害者已登入的工作階段中執行程式碼。</p>
+<p>為了取得密碼、root 權限與掩護，他們將各種伎倆與公開的漏洞利用程式混用。在某加勒比海國家能源部，他們為一名員工顯示了偽造的鎖定畫面，幾分鐘後便使用一個先前未曾在他們指令中出現過的密碼，存取了該部網域控制站上的檔案共用區。在 Linux 伺服器上，他們發送了兩個公開的 kernel 漏洞利用程式 Copy Fail 與 Dirty Frag 來取得 root 權限，並直接從記憶體執行；第一條 Dirty Frag 指令是在該漏洞揭露後五天發出的。在那些加勒比海國家的部會中，他們投放了一個自稱「Kaspersky Blinder &amp; Sustained Killer」的驅動程式，該程式使用已於 2012 年過期的憑證簽署。</p>
+<p>這項行動的觸角遠遠超出 GitHub。拉丁美洲與義大利團隊建置了以 GitLab 命名的植入程式版本，並在 2026 年 10 月透過某加勒比海國家部會網路內部的代理，探測以 GitLab 作為通道的可行性。在菲律賓，他們投放了一個在 GitHub Actions 上以 antino 為名建置的 Rust 植入程式，該程式透過 Microsoft Graph 接收指令，與 Kaspersky 稱為 GraphDoor 的 Graph 型後門不同。部分 2025 年的 GitDoor 建置版本完全略過了 GitHub，轉而呼叫偽裝成 Adobe 與 Outlook 服務的仿冒網域，而他們的第二個植入程式家族也在拉丁美洲使用了相同的網域。</p>
+<p>透過服務某南亞政府主機的 repository，他們發送了兩個會回連至其自有伺服器的客製化遠端存取工具，且這兩個網域都未曾出現在先前的資安廠商報告中。在越南，他們針對一個網路建置了 Cobalt Strike beacon，放在名為 VPQH（越南國會辦公廳的越南文縮寫）的資料夾中，並設定其透過該網路內部的代理連線至伺服器。在 2026 年 8 月至 9 月間，他們透過一個將 beacon 隱藏在 Windows 登錄檔中的客製化 Rust 載入器來載入該 beacon。他們也透過 Ably 與 Pusher 訊息服務執行代理，並建置了 27 個客製化上傳程式，能夠加密檔案並傳送至 OneDrive，且自 2026 年 9 月起也能傳送至 Google Drive。</p>
+<h2 id="sec-8">操作者</h2>
+<p>這 104 個 repository 屬於同一項行動，並以區域團隊的方式運作。每個團隊都有自己的 GitHub 帳號、中繼伺服器、植入程式建置版本以及負責區域：台灣；菲律賓；越南與東南亞；尚比亞與烏干達；南亞與中亞；拉丁美洲與義大利。多個團隊經常在同一分鐘內發送指令。所有團隊投放的 payload 在位元組層級完全相同，從相同的位址區塊租用中繼伺服器，並使用同一批次註冊的帳號。</p>
+<p>操作者使用簡體中文撰寫內容，並遵守北京辦公時間：所有指令中有 85% 是在北京時間上午 8 點至晚上 7 點之間寫入的，中間有午休時間，而週六的指令數量約為平日的七分之一到八分之一。他們也遵守中國大陸的國定假日行事曆：在多數國定假日期間指令幾乎完全停止，並在中國官方規定補班的週六回升，這是只有中國大陸才會遵循的作息表。在 2026 年 4 月的清明連假期間，負責針對國民黨的團隊在下令索取習近平會面相關文件的同時，發送了 651 條指令。</p>
+<p class="figcap">原圖：依北京時間各時段統計的指令佔比（見<a href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener noreferrer">原文頁面</a>）</p>
+<p>他們的帳號使用 Yahoo 與網易 163.com 的電子郵件地址。他們上傳的檔案路徑洩漏了工具資料夾名稱：「反向木馬，通用」、「VShell，繞過 Kaspersky」、「最新設定好的木馬」。他們的框架名為 medusa，其下載目錄會依據各受害主機的 IP 與主機名稱進行歸檔。</p>
+<p>這些跡象中的任何一項都可能被偽造。但若要偽造所有跡象，就必須讓六個團隊在長達兩年的時間裡，完全配合中國大陸的工作日、午休與週六補班制度，連同工具的編譯時間也落在同一套時鐘上，並且在工具本身的路徑中寫入中文資料夾名稱。我們研判操作者是一個位於中國大陸的辦公室團隊。這是一項研判，而非證明，但也與 Sophos（稱該組織位於中國）及 Kaspersky（指向使用中文的組織）的說法一致。</p>
+<p>操作者自己的一台測試主機上安裝了 CC Switch，這是一款用來切換程式開發代理 Claude Code 與 Codex 背後的模型供應商的工具。指令中沒有任何跡象顯示有程式開發代理在運作：這些指令讀起來像是人工手打的，每看到一個回應才打下一條。</p>
+<h2 id="sec-9">GitHub repository 如何成為指令紀錄</h2>
+<p>操作者通常會在幾小時內刪除他們的指令，但 Git repository 不會遺忘。每一條指令都是一次 commit，每一次刪除也是另一次 commit，因此公開歷史紀錄保留了操作者送出的每一條指令，以及他們將指令排入的時間。本研究判讀的正是這份歷史紀錄。</p>
+<p>這個通道本身很簡單。每個植入程式都會輪詢一個公開的 GitHub repository，尋找以其工作階段命名的指令檔案。為了送出指令，操作者會 commit 該檔案，植入程式讀取並執行它，之後該檔案會被刪除。解碼出來的是一個動詞及其參數：scanDir 用於列出資料夾內容，downloadFile 用於回傳檔案，uploadFile 用於投放工具，shell 用於執行命令列，以及將更多程式碼載入記憶體的指令。在 Linux 伺服器上，這些動詞會載入 ELF 物件、啟動 Ably 代理並讀取主機的公開 IP。</p>
+<p class="figcap">原圖：公開的 GitHub commit 如何將指令傳遞給植入程式（見<a href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener noreferrer">原文頁面</a>）</p>
+<p>一條指令並不能證明有任何事情實際發生。刪除紀錄無法顯示指令是否執行：多數刪除發生在數小時之後，且是以批次清理的方式一次清除多個受害者的檔案；而植入程式回傳的任何內容，都送往了我們沒有打開的私人 repository。真正顯示植入程式有回應的，是操作者自己的操作順序：他們先列出磁碟機內容，開啟該清單中的某個資料夾，接著索取裡面的檔案。因此，指令中多數的資料夾與檔案名稱，都是操作者在受害主機上見過的名稱，而本篇文章報告的是他們下令索取的內容，而非實際送達的內容。</p>
+<p>指令本身也無法證明是誰寫的。這些檔案並未簽章，而且 commit 的作者名稱可以隨意設定；操作者自己的 commit 帶有 INSOMNIA 這個名稱。GitHub 真正會記錄下來的是推送（push）。推送需要具備該 repository 寫入權限的權杖，無論 commit 本身宣稱是誰，GitHub 的推送紀錄都會將該次操作記錄在提供該權杖的帳號名下。這些 repository 各自屬於一個操作者帳號，而那 92 個 C2（指揮控制）repository 中的每一條指令，都來自操作者自己的帳號。</p>
+<h2 id="sec-10">移除植入程式的方法</h2>
+<p>操作者的存取權杖是這個通道唯一的鎖，因為任何能寫入 repository 的人，都能向輪詢該 repository 的植入程式發送指令。這是一把雙面刃。GitHub 控制著每一個這樣的 repository。GitHub 本身，或持有法院命令的執法機關，都可以向這些植入程式發送它們自己的退出指令。FBI 曾在一次由法國主導的國際行動中對 PlugX 採取過這種做法：它利用該惡意軟體自身的自我刪除指令，將其從約 4,200 台美國電腦中移除，該行動於 2025 年 1 月對外公布。</p>
+<h2 id="sec-11">如何偵測基於 GitHub 的 C2</h2>
+<p>很少有網路會封鎖 github.com，而這正是此設計的用意所在。讓 GitDoor 露餡的，是誰在與 GitHub 通訊，以及通訊的方式：</p>
+<ul><li>某台伺服器或非工程部門的桌上型電腦，全天候輪詢 api.github.com 的 repository 內容，包括夜晚與週末。</li><li>在貴組織可見的任何 repository 中，出現由 INSOMNIA &lt;INSOMNIA@github.com&gt; 提交、且訊息為 commit from INSOMNIA 的 commit。</li><li>符合 main.&lt;code&gt;.&lt;4 chars&gt;.js 或較舊格式 main.&lt;code&gt;.js（結尾可能帶有 .kmap、.pmap、.apmap、.swp 或 .tmp）的檔案出現在 repository 中，並在之後被批次刪除。</li><li>不僅是工作站，連儲存設備也在輪詢 GitHub。在 Linux 上，操作者曾下令在 QNAP NAS 上寫入自動執行腳本。</li></ul>
+<p>更廣泛的教訓適用於任何程式碼託管 C2。受信任的平台能打造出安靜的通道，但同時也會保留完整的紀錄。</p>
+<h2 id="sec-12">揭露</h2>
+<p>揭露這起事件花費的時間比發現它還長。這些指令點名了位於 23 個國家的受害者，若將通知寄到操作者能讀取的收件匣，將會打草驚蛇。2026 年 11 月 19 日，我們向 GitHub 通報了這些 repository，向 Microsoft 通報了已簽章的驅動程式，並通知了 17 個受影響國家的國家級 CERT（包括 CISA）以及 FBI。受害者清單僅透過各團隊已確認的管道傳送。</p>
+<p>有些管道花了數天才找到，少數 CERT 團隊只能透過其他 CERT 才能聯繫上。截至 11 月 25 日，GitHub 已下架全部 104 個 repository。收到清單的各國團隊已確認正在通知相關組織。</p>
+<p>操作者選擇 GitHub 是為了隱匿行蹤。而 GitHub 保留了每一條指令的紀錄。</p>
+<h2 id="sec-13">先前研究</h2>
+<p>Kaspersky 於 2026 年 11 月 17 日揭露此行動為 Operation ShadowCloud，並點名了九個操作者帳號；其中有七個 repository 屬於我們找到的 104 個 repository 之列。該報告記錄了植入程式、其指令集、中繼伺服器與載入器，但未包含操作者送出的指令。截至 11 月 17 日，Kaspersky 所提及的七個 repository 中已有 17,385 條指令被排入，其中 17,382 條後來遭到刪除。</p>
+<p>Sophos 則以 BRONZE SANDCASTLE 之名追蹤同一行動的一部分，稱其為位於中國的組織，其受害者分布於菲律賓、台灣、阿富汗與納米比亞。</p>
+<p>Kaspersky 並未明確將行動歸因於單一組織，但在與 GitDoor 相同的暫存資料夾中，發現了兩個使用中文的組織 FamousSparrow 與 CopperTurtle 的植入程式，且部署時間與 GitDoor 相差不到一天。</p>
+<p>這些 repository 將他們的報告與我們的研究串聯起來：Kaspersky 列出的 22 台中繼伺服器中，有 20 台出現在指令中；而操作者上傳的工具裡，也包含 Kaspersky 報告中的七個檔案與 Sophos 報告中的兩個檔案。Kaspersky 列出的其中一個 C2（指揮控制）網域 ekmt.tw，正對應了國民黨（KMT）內部網域的名稱。操作者於 2026 年 3 月至 5 月間在國民黨相關 repository 中使用的一台中繼伺服器，在網際網路掃描資料中至今仍將 ekmt.tw 回報為其主機名稱。</p>
+<p>本研究的新發現包括：另外 97 個 repository、我們從植入程式中解密出名稱的 23 個上傳用 repository（目前已全數下架），以及解碼後的指令本身——這些指令揭露了操作者向誰索取了什麼內容，以及何時索取。</p>
+<h2 id="sec-14">研究方法</h2>
+<h3>我們讀取了什麼，又有哪些沒有碰</h3>
+<p>我們僅讀取了 GitHub 中繼資料：repository、使用者與 commit API、commit 搜尋，以及公開的 GH Archive 事件串流。</p>
+<p>指令檔案均在隔離的雲端機器上擷取與解碼，從未在工作站上處理。</p>
+<p>操作者上傳的工具是從指令中重建，並在同一台機器上進行靜態分析：包含 347 個 VirusTotal 從未見過的工具，以及八個防毒引擎已標記的載入器。這些檔案皆未實際執行。在報告發布前，我們僅透過雜湊值查詢 VirusTotal；於發布當日，我們上傳了不含任何受害者資料或帳密憑證的操作者自製工具。</p>
+<p>我們沒有打開植入程式用來上傳資料的私人 repository，也沒有使用在指令中發現的任何帳密憑證，更未曾聯繫任何操作者伺服器。</p>
+<h3>我們如何讀取指令</h3>
+<p>每個植入程式工作階段都有一個代碼，植入程式會向其 repository 輪詢名為 main.&lt;code&gt;.&lt;4 chars&gt;.js 的檔案。較舊的 repository 則使用較短的 main.&lt;code&gt;.js 並就地覆寫。</p>
+<p>指令檔案通常會在數小時後，由 INSOMNIA &lt;INSOMNIA@github.com&gt; 透過 commit 批次刪除。操作者自己的 commit 則帶有相同的訊息：「commit from INSOMNIA」。</p>
+<p>每個指令檔案的外層是 base64 編碼及以自身檔名進行的 XOR 運算，內裹一個 AES-256 資料區塊，而其金鑰就位於同一個檔案中。內部則包含一個 JSON 動詞及其參數。</p>
+<p>檔案中沒有任何簽章。我們在離線環境下測試了這一點：我們用全新的金鑰自行撰寫了一個指令檔案，而我們依照植入程式解密步驟逐一實作的解碼器，讀取它的結果與真實指令檔案完全一致。這次測試沒有對外發布任何東西。</p>
+<p>由於 commit 時間可由用戶端自行設定，因此我們引用的時間均已與 GitHub 自身的推送紀錄核對過。</p>
+<h3>我們如何統計</h3>
+<p>downloadFile 指令會指名一個操作者在植入程式回傳的資料夾清單中所看到的檔案。如果植入程式送出該檔案，它會被傳送到一個我們沒有打開的私人 repository，因此這些指令顯示的是下令索取檔案的紀錄，而非實際送達的檔案。</p>
+<p>索取的不重複檔案數是指依 repository、主機與路徑去除重複後的 downloadFile 指令數。海岸防衛隊的數字則是統計不重複的檔案名稱數。</p>
+<p>只有當解碼後的指令顯示某個具名組織的主機或內部檔案時，該國家才會被計入，且計入的是該組織所屬的國家，而非主機所在的位置。在其中 16 個國家中，主機本身就帶有該組織的網域、雲端租戶或帳號。而在另外 7 個國家（其中包括印度與泰國）中，指令則是在未顯示擁有者的主機上（例如承包商的電腦或共用的備份伺服器）發現該組織的內部檔案。</p>
+<p>超過半數解碼後的指令，是發送給我們無法關聯到任何具名組織的主機。</p>
+<h3>我們如何找到這些 repository</h3>
+<p>自 2024 年起逐月執行 GitHub 的 commit 搜尋「commit from INSOMNIA」，共回傳了 61 個 repository。這漏掉了 Kaspersky 已經點名的兩個，因此單靠 commit 搜尋會低估數量。</p>
+<p>透過搜尋 INSOMNIA 的 commit 電子郵件地址，我們找到了其餘幾乎所有的 repository，只差兩個。</p>
+<p>公開的 GH Archive 推送串流則找出了最後那兩個，兩者皆為測試用 repository。</p>
+<p>另外還有五個來自與已知帳號成批註冊的帳號，這些帳號在幾分鐘內相繼建立，且採用相同的命名風格。</p>
+<p>在這 104 個 repository 中，有七個屬於操作者自己的測試主機，四個雖已事先建立但從未收到任何植入程式連線。另有一個僅包含五條我們無法解碼的指令，扣除後剩下 92 個。</p>
+<h2 id="sec-15">附錄：入侵指標</h2>
+<p>各團隊共用的指標。特定案件的指標已透過經確認的管道交給各國 CERT。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">類型</th><th scope="col">指標（原文）</th><th scope="col">說明</th></tr></thead><tbody><tr><td class="k" data-label="類型">Git 作者</td><td data-label="指標（原文）"><code>INSOMNIA &lt;INSOMNIA@github.com&gt;</code></td><td data-label="說明">操作者 commit 與批次刪除的作者</td></tr><tr><td data-label="類型">commit 訊息</td><td data-label="指標（原文）"><code>commit from INSOMNIA</code></td><td data-label="說明">操作者的 commit</td></tr><tr><td class="k" data-label="類型">檔名</td><td data-label="指標（原文）"><code>main.&lt;code&gt;.&lt;4 chars&gt;.js, older main.&lt;code&gt;.js, optional .kmap, .pmap, .apmap, .swp, .tmp</code></td><td data-label="說明">指令檔，事後批次刪除</td></tr><tr><td class="k" data-label="類型">URL</td><td data-label="指標（原文）"><code>api.github.com/repos/&lt;owner&gt;/&lt;repo&gt;/contents</code></td><td data-label="說明">植入程式全天候輪詢</td></tr><tr><td class="k" data-label="類型">網域</td><td data-label="指標（原文）"><code>openclawapi.webredirect.org</code></td><td data-label="說明">自製遠端存取工具，2026 年 8 月</td></tr><tr><td class="k" data-label="類型">網域</td><td data-label="指標（原文）"><code>n.deepso.org</code></td><td data-label="說明">自製遠端存取工具，2026 年 11 月</td></tr><tr><td class="k" data-label="類型">網域</td><td data-label="指標（原文）"><code>rest.ably.io</code></td><td data-label="說明">Linux 上的 Ably 代理管道；本身是正常服務，需搭配其他指標判斷</td></tr><tr><td class="k" data-label="類型">DLL 側載組合</td><td data-label="指標（原文）"><code>javaw.exe, jar.exe, jconsole.exe, jcef_helper.exe + jli.dll</code></td><td data-label="說明">簽章程式旁放置惡意 DLL 與 base64 酬載檔</td></tr><tr><td class="k" data-label="類型">DLL 側載組合</td><td data-label="指標（原文）"><code>sandboxiewuau.exe, Start.exe, updater.exe, agent.exe, component.exe + SbieDll.dll</code></td><td data-label="說明">同上</td></tr><tr><td class="k" data-label="類型">DLL 側載組合</td><td data-label="指標（原文）"><code>wsc_proxy.exe + wsc.dll; updater.exe + libcef.dll; LineAppMgr.exe + msvcp140.dll; ituneshelper.exe + CoreFoundation.dll; zoomit.exe + winmm.dll; pythonw.exe + python39.dll; mpclient.exe + mpclient.dll; RtkNGUI64.exe + RtkNGUI64Loc.dll; adguardnetreg.exe + AdguardNetLib.dll; settings.exe + MSIMG32.dll; vmnat.exe + hpqhvsei.dll</code></td><td data-label="說明">同上</td></tr><tr><td class="k" data-label="類型">酬載檔</td><td data-label="指標（原文）"><code>config.ini (most common), usrClass.dat, store.dat, EASports.conf, ThirdPartyNotice.txt, update.log, legacy.key</code></td><td data-label="說明">由側載 DLL 讀取的 base64 酬載</td></tr><tr><td class="k" data-label="類型">暫存資料夾</td><td data-label="指標（原文）"><code>C:\ProgramData\intel, %LOCALAPPDATA%\Programs, %LOCALAPPDATA%\Microsoft\WindowsApps, C:\Users\Public, C:\Users\Public\Libraries, C:\ProgramData\ssh, C:\PerfLogs\sc2</code></td><td data-label="說明">此處的執行檔可疑</td></tr><tr><td class="k" data-label="類型">排程工作</td><td data-label="指標（原文）"><code>\SystemOptimizer, \SystemOptimizerTemp, \SystemOptimizerCustomEvent, \SamsungMagician, Lenovo-BACKUP-&lt;SID&gt;, Adobe-Agent-&lt;SID&gt;, javaw-&lt;SID&gt;, \Microsoft\XblGameSave\Telemetry</code></td><td data-label="說明">持續性機制</td></tr><tr><td class="k" data-label="類型">登錄機碼</td><td data-label="指標（原文）"><code>HKLM\SYSTEM\CurrentControlSet\Control\SecurityProviders\WDigest\UseLogonCredential = 1</code></td><td data-label="說明">設為以明文儲存密碼</td></tr><tr><td class="k" data-label="類型">檔案</td><td data-label="指標（原文）"><code>Record.exe with 2025.evtx</code></td><td data-label="說明">事件紀錄清除工具</td></tr><tr><td class="k" data-label="類型">檔案</td><td data-label="指標（原文）"><code>proc.png, &lt;host IP&gt;.dmp, 11.txt</code></td><td data-label="說明">偽裝的 LSASS 傾印</td></tr><tr><td class="k" data-label="類型">MD5</td><td data-label="指標（原文）"><code>552f0a9cc5fc3755721fa49be05e8035</code></td><td data-label="說明">Kaspersky 公布的 GitDoor 樣本（用戶端版本 1.1.6）</td></tr></tbody></table></div>
+</article></main>
+<footer>
+<p>本頁為非官方繁體中文翻譯，由 AI 模型翻譯與審校，未經人工校稿；原文版權屬原作者，僅供閱讀與研究。若有出入，以原文為準。權利人要求即下架。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button><img src="" alt=""></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img'), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>
